@@ -1,0 +1,96 @@
+html,
+body {
+  background: #fffae7;
+}
+
+.ya-form-record {
+  font-family: 'Wed', Georgia, serif;
+}
+
+.ya-form-section {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 0 15px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.ya-form-section h2 {
+  margin: 0 0 24px;
+  color: #ec99ba;
+  font-family: 'hand', Arial, sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.ya-form-frame {
+  width: 100%;
+  overflow: hidden;
+  background: rgba(255, 250, 231, 0.8);
+}
+
+.ya-form-frame iframe {
+  display: block;
+  width: 100%;
+  min-height: 650px;
+}
+
+@media screen and (min-width: 481px) {
+  .ya-form-record {
+    display: none;
+  }
+}
+
+
+/* Force the original mobile invitation to stay visible in desktop preview. */
+.t-screenmax-480px,
+.t-screenmax-640px,
+.t-screenmax-980px,
+.t-screenmax-1200px {
+  display: block !important;
+}
+
+.t-screenmin-640px,
+#rec2420827751 {
+  display: none !important;
+}
+
+.t-records {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+
+
+html.invite-locked,
+body.invite-locked {
+  overflow: hidden !important;
+  height: 100vh !important;
+  position: static !important;
+}
+
+html.invite-open,
+body.invite-open,
+body.invite-open.locked,
+body.invite-open.t-body_scroll-locked {
+  overflow: auto !important;
+  height: auto !important;
+  position: static !important;
+}
+
+body.invite-locked #rec2420827571 {
+  cursor: pointer;
+}
+
+body.invite-locked #rec2420827571 .t-animate,
+body.invite-locked #rec2420827571 .t-animate_started {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+body.invite-locked #rec2420827571 [id^="sbs-"] {
+  animation: none !important;
+  transform: none !important;
+}
